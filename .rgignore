@@ -4,7 +4,6 @@
 tags
 .tags
 *.tags
-*.ini
 *.map
 *.obj
 *.bak
@@ -13,7 +12,6 @@ tags
 *.cbp
 DoxyFile
 Doxyfile
-*.cfg
 *.dsp
 *.dsw
 *.dll
